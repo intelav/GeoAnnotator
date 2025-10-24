@@ -1,7 +1,7 @@
 # 🛰️ GeoAnnotator: Manual & Assisted Satellite Image Annotation
 
 **An end-to-end framework for interactive, AI-assisted satellite image annotation and YOLO dataset preparation.**
-Developed under the **SvarAikyam AI / AI Fusion** research initiative, **GeoAnnotator** integrates **Segment Anything (SAM)**, **YOLOv8**, and an intuitive **web-based labeling interface** to streamline the creation of high-quality datasets for geospatial computer vision.
+ **GeoAnnotator** integrates **Segment Anything (SAM)**, **YOLOv8**, and an intuitive **web-based labeling interface** to streamline the creation of high-quality datasets for geospatial computer vision.
 
 ---
 
